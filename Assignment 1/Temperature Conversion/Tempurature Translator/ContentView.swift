@@ -1,7 +1,7 @@
 //Assignment 1 Part 1
 //ContentView.swift
 //  Tempurature Translator
-// Created by Arman Sarrafi
+// Created by Arman Sarrafi and Christopher Gutierrez Maldonado
 //  Created by asarrafi on 8/24/26.
 //
 
