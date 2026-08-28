@@ -2,7 +2,7 @@
 //  Part2View.swift
 //  Tempurature Translator
 //  Assignment 1 Part 2
-//  Created by Arman Sarrafi
+//  Created by Arman Sarrafi and Christopher Gutierrez Maldonado
 //8/25/26
 
 
